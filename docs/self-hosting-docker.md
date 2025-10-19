@@ -1,6 +1,6 @@
 # Self hosting docker guide
 
-So you want to create a bot? Let's get you started!
+So you want to create a bot? Let's get you started!!
 
 ## Requirements (not covered)
 - Webserver (Apache2, nginx, etc.)
